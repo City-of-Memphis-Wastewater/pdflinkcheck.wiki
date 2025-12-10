@@ -1,3 +1,5 @@
+Nope. This is wrong. Termux installation of fitz has not succeeded. Try borb.
+
 # Termux Installation Guide for PyMuPDF (`fitz`) – 2025 Working Method
 
 This is the **only reliably working method** as of December 2025 for installing PyMuPDF (imported as `fitz`) on Termux (Android aarch64).  
