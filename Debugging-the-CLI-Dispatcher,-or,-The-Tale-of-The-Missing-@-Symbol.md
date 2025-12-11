@@ -10,6 +10,20 @@ File in question (unfixed): [cli_typer_no_args_no_gui_silent.py](https://github.
 
 ---
 
+# Changelog Entry, After Building the Workaround when cli.main() would not trigger
+### Fixed
+
+## [1.1.5] – 2025-12-10
+- CLI Default Action (GUI Launch):** Fixed an issue where running the CLI with no arguments (e.g., `uv run python -m pdflinkcheck.cli`) resulted in a silent exit instead of executing the default GUI launch logic defined in the `main` callback.
+    * This was due to a non-obvious failure in the Typer/Click dispatch mechanism when processing an empty argument list, even with `invoke_without_command = True` set on the main app.
+    * **Workaround Implemented:** The fix introduces a manual check in the `if __name__ == "__main__":` block that forces the call to `_launch_default_gui()` when `len(sys.argv) <= 1`, bypassing the unreliable dispatcher for the default action.
+    - Relevant: Click/Typer behavior discussions:
+        - https://github.com/pallets/click/issues/756
+        - https://github.com/fastapi/typer/discussions/756
+        - https://typer.tiangolo.com/tutorial/commands/#show-the-help-message-if-no-command-is-given
+        - https://github.com/fastapi/typer/pull/751 
+---
+
 # Bug Report, Lovingly Crafted
 Title: **`@app.callback()` Fails to Execute Default Action (`invoke_without_command=True`) in Complex Environment, Leading to Silent Exit.**
 
