@@ -4,11 +4,12 @@ It turned out I was misssing the @ symbol in @app.callback(),
 decorating def main(ctx: typer.Context).
 Enjoy.
 
-File in question (unfixed): [cli_typer_no_args_no_gui_silent.py](https://github.com/user-attachments/files/24112374/cli_typer_no_args_no_gui_silent.py)
+File in question (unfixed): [cli_typer_no_args_no_gui_silent.py](https://github.com/user-attachments/files/24112383/cli_typer_no_args_no_gui_silent.py)
 
 ---
 
-Title :**`@app.callback()` Fails to Execute Default Action (`invoke_without_command=True`) in Complex Environment, Leading to Silent Exit.**
+# Bug Report, Lovingly Crafted
+Bug Report Title:**`@app.callback()` Fails to Execute Default Action (`invoke_without_command=True`) in Complex Environment, Leading to Silent Exit.**
 
 ### Problem Description
 
