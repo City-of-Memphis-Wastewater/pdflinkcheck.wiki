@@ -1,7 +1,9 @@
 Herein you will find a report I was very close to posting to FastAPI/Typer, 
 because the no arg case was not doing anything at all.
+
 It turned out I was misssing the @ symbol in @app.callback(), 
 decorating def main(ctx: typer.Context).
+
 Enjoy.
 
 File in question (unfixed): [cli_typer_no_args_no_gui_silent.py](https://github.com/user-attachments/files/24112383/cli_typer_no_args_no_gui_silent.py)
