@@ -1,11 +1,13 @@
-```
-Herein you will find a report I was very close to posting to FastAPI/Typer, because the no arg case was not doing anything at all.
-It turned out I was misssing the @ symbol in @app.callback(), decorating def main(ctx: typer.Context).
-Enjoy.
-```
-### Title
 
-**`@app.callback()` Fails to Execute Default Action (`invoke_without_command=True`) in Complex Environment, Leading to Silent Exit.**
+Herein you will find a report I was very close to posting to FastAPI/Typer, 
+because the no arg case was not doing anything at all.
+It turned out I was misssing the @ symbol in @app.callback(), 
+decorating def main(ctx: typer.Context).
+Enjoy.
+
+---
+
+Title :**`@app.callback()` Fails to Execute Default Action (`invoke_without_command=True`) in Complex Environment, Leading to Silent Exit.**
 
 ### Problem Description
 
@@ -195,7 +197,8 @@ The pure-Click  v8.3.1 CLI version has been implemented in `pdflinkcheck` to cir
 
 ----
 # Actual solution
-I had a missing decorator symbol
+Hold the presses.
+I had a missing decorator symbol.
 
 ```
 # BROKEN
