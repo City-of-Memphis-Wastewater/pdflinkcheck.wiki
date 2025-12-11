@@ -9,7 +9,7 @@ File in question (unfixed): [cli_typer_no_args_no_gui_silent.py](https://github.
 ---
 
 # Bug Report, Lovingly Crafted
-Bug Report Title:**`@app.callback()` Fails to Execute Default Action (`invoke_without_command=True`) in Complex Environment, Leading to Silent Exit.**
+Title: **`@app.callback()` Fails to Execute Default Action (`invoke_without_command=True`) in Complex Environment, Leading to Silent Exit.**
 
 ### Problem Description
 
